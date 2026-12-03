@@ -15,4 +15,12 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/cherrybagla17-tech/leetcode/tree/master/0412-fizz-buzz) |
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/cherrybagla17-tech/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/cherrybagla17-tech/leetcode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
